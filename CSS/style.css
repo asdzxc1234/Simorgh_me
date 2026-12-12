@@ -18,7 +18,7 @@ body {
     line-height: 2;
 }
 
-/* سربرگ */
+
 header {
     background: #173c32;
     color: #f8f4e9;
@@ -62,7 +62,7 @@ header {
     margin: 0;
 }
 
-/* منوی اصلی */
+
 nav {
     background: #102e27;
     display: flex;
@@ -115,7 +115,7 @@ nav a[aria-current="page"] {
     background: #ffffff10;
 }
 
-/* بنر و معرفی */
+
 .main-banner {
     text-align: center;
     margin: 28px auto;
@@ -160,7 +160,7 @@ nav a[aria-current="page"] {
     letter-spacing: 1px;
 }
 
-/* دکمه‌ها */
+
 .button {
     display: inline-block;
     background: #b96f48;
@@ -197,7 +197,7 @@ nav a[aria-current="page"] {
     text-decoration: underline;
 }
 
-/* کارت‌ها و بخش‌های عمومی */
+
 .section-area {
     margin: 42px auto;
     padding: 0 25px;
@@ -414,7 +414,7 @@ nav a[aria-current="page"] {
     margin-bottom: 0;
 }
 
-/* بخش تصویری محصولات */
+
 .category-showcase {
     display: flex;
     align-items: center;
@@ -448,7 +448,7 @@ nav a[aria-current="page"] {
     color: #526157;
 }
 
-/* پاصفحه */
+
 footer {
     background: #102e27;
     border-top: 5px solid #b96f48;
@@ -474,13 +474,13 @@ footer p {
     margin: 7px;
 }
 
-/* دسترسی با صفحه‌کلید */
+
 a:focus, summary:focus {
     outline: 3px solid #c47b4b;
     outline-offset: 4px;
 }
 
-/* نمایش در صفحه‌های کوچک */
+
 @media (max-width: 800px) {
     .features {
         flex-direction: column;
